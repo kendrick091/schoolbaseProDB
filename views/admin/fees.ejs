@@ -117,11 +117,11 @@
     
     <div style="
   margin: 20px 0;
-  padding: 20px;
+  padding: clamp(10px, 1.5vw, 20px);
   background: #0f5132;
   color: white;
   border-radius: 10px;
-  display: flex;
+  display: grid;
   justify-content: space-between;
   align-items: center;
 ">
@@ -146,16 +146,16 @@
         <option value="term2">Second Term</option>
         <option value="term3">Third Term</option>
     </select>
-
-</div>
-
     <button
     onclick="paySchoolFees()"
     style="
       background: #198754;
       color: white;
-      font-size: 22px;
+      font-size: clamp(14px, 1.5vw, 18px);
       padding: 15px 25px;
+      width: 100%;
+      max-width: 700px;
+      margin-top: clamp(10px, 1.5vw, 20px);
       border: none;
       border-radius: 8px;
       cursor: pointer;
@@ -163,6 +163,9 @@
   >
     Pay ₦<%= totalSchoolFee.toLocaleString() %>
   </button>
+
+</div>
+    
   <%}else{%>
     <h2 style="color: rgb(75, 75, 211);">Paid Already</h2>
   <%}%>
@@ -182,6 +185,7 @@
     />
 
     </div>
+    <div class="table-wrapper">
   <table id="studentTable">
     <thead>
       <tr>
@@ -217,6 +221,7 @@
       <% }); %>
     </tbody>
   </table>
+  </div>
 
   </div>
   <%}%>
@@ -224,6 +229,7 @@
     <%}else{%>
       <p>unauthorized</p>
     <%}%>
+</div>
 </div>
 <!-- <script>
   window.PAYSTACK_PUBLIC_KEY = "<%= paystackKey %>";
