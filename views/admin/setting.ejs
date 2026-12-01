@@ -195,6 +195,21 @@
     <!-- GRADE REMARK SETTINGS -->
 <div class="card">
   <h3>Grade Remarks</h3>
+  <div style="border: 1px solid rgba(145, 145, 207, 0.685)">
+    <h3>Enable Teacher(s) Statement</h3>
+    <label>
+        <input type="radio" name="teacherRemarkType" value="1"
+          <%= school.teacherRemarkType === 1 ? 'checked' : '' %>>
+        Type 1 (enable only remark)
+      </label>
+
+      <label>
+        <input type="radio" name="teacherRemarkType" value="2"
+          <%= school.teacherRemarkType === 2 ? 'checked' : '' %>>
+        Type 2 (enable both remark and statement)
+      </label>
+  </div>
+  
   <p>Set remarks that appear on student results based on grades.</p>
 
   <div class="grade-remarks">

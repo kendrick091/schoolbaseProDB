@@ -240,6 +240,7 @@ router.post(
         updatedSeniorSecondaryFee3,
 
         resultView,
+        teacherRemarkType,
         remarks
 
       } = req.body;
@@ -369,7 +370,9 @@ router.post(
           F:
             remarks?.F || ''
 
-        }
+        },
+
+        teacherRemarkType: Number(teacherRemarkType)
 
       };
 
