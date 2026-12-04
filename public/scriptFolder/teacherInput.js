@@ -41,7 +41,7 @@ function loadStudents() {
                             <input type="number" name="ca2" min="0" max="20" placeholder="2nd CA" value="${student.ca2 || ''}">
                             <input type="number" name="ca3" min="0" max="20" placeholder="3rd CA" value="${student.ca3 || ''}">
                             <input type="number" name="ca4" min="0" max="20" placeholder="4th CA" value="${student.ca4 || ''}">
-                            <input type="number" name="exam" min="0" max="60" placeholder="Exam" value="${student.exam || ''}">
+                            <input type="number" name="exam" min="0" max="100" placeholder="Exam" value="${student.exam || ''}">
 
                             <button type="submit" class="save-btn">Save</button>
                             <small class="status"></small>
