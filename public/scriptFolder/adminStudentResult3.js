@@ -58,8 +58,8 @@ async function loadResult() {
     <div class="schoolInfo">
       <div class="logo">
         <img 
-            src="${data.student?.studentPassport || '/images/default-school.png'}" 
-            alt="Student Passport">
+            src="${data.student?.studentPassport || '-'}" 
+            alt="-">
       </div>
       <div class="schoolHead">
         <div class="headSchoolName">${data.school.schoolname}</div>
@@ -257,7 +257,7 @@ function viewHeadTeacherRemark(){
     <div class="receipt-stamp-container">
     <img
                 src="/uploads/stamp/${data.school.stampSignature}"
-                alt="School Stamp and Signature"
+                alt="-"
                 class="receipt-stamp"
             >
     </div>

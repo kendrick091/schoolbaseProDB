@@ -253,7 +253,7 @@ function viewHeadTeacherRemark(){
     <div class="receipt-stamp-container">
     <img
                 src="/uploads/stamp/${data.school.stampSignature}"
-                alt="School Stamp and Signature"
+                alt="-"
                 class="receipt-stamp"
             >
     </div>
