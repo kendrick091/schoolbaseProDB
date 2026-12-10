@@ -250,7 +250,11 @@ function viewHeadTeacherRemark(){
     html += `<div class="head-teacher-remark">
     <div class="head-teacher-remark-div">
     <strong>Head Teacher's Remark:</strong>
-    ${data.headTeacherRemark}</div>
+    ${data.headTeacherRemark} 
+    <br>
+    <hr>
+    <br>
+    <hr></div>
     <br>
     <div class="receipt-stamp-container">
     <img
